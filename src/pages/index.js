@@ -1,6 +1,4 @@
 import Hero from '../components/Hero';
-import Link from 'next/link';
-
 
 
 
